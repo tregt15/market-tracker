@@ -20,6 +20,7 @@ plus scan_log.jsonl.
 """
 
 import datetime as dt
+import gzip
 import json
 import os
 import random
@@ -97,16 +98,31 @@ def parse(ts):
 
 
 def load(name, default):
+    """Read data/<name>; a big file may be stored gzipped as <name>.gz (see save)."""
     path = os.path.join(DATA, name)
+    if os.path.exists(path + ".gz"):
+        with gzip.open(path + ".gz", "rt", encoding="utf-8") as f:
+            return json.load(f)
     if os.path.exists(path):
         with open(path, encoding="utf-8") as f:
             return json.load(f)
     return default
 
 
+# files that outgrew GitHub's 100 MB limit are stored gzipped
+GZIPPED = {"games.json"}
+
+
 def save(name, obj):
     path = os.path.join(DATA, name)
     tmp = path + ".tmp"
+    if name in GZIPPED:
+        with gzip.open(tmp, "wt", encoding="utf-8", compresslevel=6) as f:
+            json.dump(obj, f, ensure_ascii=False, indent=0, separators=(",", ":"))
+        os.replace(tmp, path + ".gz")
+        if os.path.exists(path):
+            os.remove(path)
+        return
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(obj, f, ensure_ascii=False, indent=0, separators=(",", ":"))
     os.replace(tmp, path)

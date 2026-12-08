@@ -70,7 +70,7 @@ new-game scan run every 3 hours.
 | `docs/analysis-prompt.md` | The analysis prompt template (`{{COVERAGE}}` is filled in at build time). |
 | `tracker/roblox.py` | Public Roblox web API calls, paced to stay under rate limits. |
 | `docs/index.html` | The dashboard page (copied into `site/`, which GitHub Pages serves). |
-| `data/games.json` | One entry per tracked game. |
+| `data/games.json.gz` | One entry per tracked game (gzipped; the plain file passed GitHub's 100 MB limit). |
 | `data/state.json` | Scan positions and a log of recent runs. |
 | `data/snapshots/*.jsonl` | One line per game per snapshot, one file per day. |
 | `data/charts`, `badges`, `servers`, `groups` | The same, for chart positions, badge counts, server fill and group members. |
