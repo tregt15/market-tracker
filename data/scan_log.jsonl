@@ -778,3 +778,6 @@
 {"t":"2026-12-22T23:58:17Z","pass":"scan-2d","from":10791566139,"to":10791686139,"ids":120000,"public_named":22276,"not_yet_tracked":22276,"voted":887,"added":111,"sampled":6}
 {"t":"2026-12-22T23:58:17Z","pass":"scan-10d","from":10785878514,"to":10785998514,"ids":120000,"public_named":28384,"not_yet_tracked":28339,"voted":1032,"added":56,"sampled":0}
 {"t":"2026-12-22T23:58:17Z","pass":"scan-20d","from":10780555414,"to":10780606624,"ids":51210,"public_named":10491,"not_yet_tracked":10396,"voted":851,"added":33,"sampled":0}
+{"t":"2026-12-23T02:56:01Z","pass":"scan-2d","from":10791686139,"to":10791806139,"ids":120000,"public_named":21798,"not_yet_tracked":21798,"voted":866,"added":91,"sampled":6}
+{"t":"2026-12-23T02:56:01Z","pass":"scan-10d","from":10785998514,"to":10786118514,"ids":120000,"public_named":26776,"not_yet_tracked":26728,"voted":1048,"added":66,"sampled":0}
+{"t":"2026-12-23T02:56:01Z","pass":"scan-20d","from":10780606624,"to":10780655619,"ids":48995,"public_named":10319,"not_yet_tracked":10235,"voted":737,"added":31,"sampled":0}
