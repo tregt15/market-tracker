@@ -919,3 +919,6 @@
 {"t":"2026-12-29T00:10:57Z","pass":"scan-2d","from":10795264464,"to":10795353842,"ids":89378,"public_named":15567,"not_yet_tracked":15567,"voted":1297,"added":159,"sampled":6}
 {"t":"2026-12-29T00:10:57Z","pass":"scan-10d","from":10789607969,"to":10789727969,"ids":120000,"public_named":23990,"not_yet_tracked":23813,"voted":969,"added":17,"sampled":0}
 {"t":"2026-12-29T00:10:57Z","pass":"scan-20d","from":10782449522,"to":10782569522,"ids":120000,"public_named":30978,"not_yet_tracked":30876,"voted":1704,"added":36,"sampled":0}
+{"t":"2026-12-29T03:25:57Z","pass":"scan-2d","from":10795353842,"to":10795454447,"ids":100605,"public_named":17839,"not_yet_tracked":17839,"voted":1249,"added":153,"sampled":6}
+{"t":"2026-12-29T03:25:57Z","pass":"scan-10d","from":10789775712,"to":10789895712,"ids":120000,"public_named":18784,"not_yet_tracked":18463,"voted":1668,"added":29,"sampled":0}
+{"t":"2026-12-29T03:25:57Z","pass":"scan-20d","from":10782569522,"to":10782689522,"ids":120000,"public_named":29972,"not_yet_tracked":29916,"voted":1392,"added":16,"sampled":0}
